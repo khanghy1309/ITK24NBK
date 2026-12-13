@@ -1747,7 +1747,7 @@ Register accounts on Online Judges:
   | **SPOJ**       | [COT2](https://www.spoj.com/problems/COT2/)                                               | _Mo's Algorithm on Trees, LCA_         |
   | **Luogu**      | [Candy Park](https://www.luogu.com.cn/problem/P4074)                                      | _Mo's Algorithm on Trees with Updates_ |
 
-### Lesson 76 (09.11.26)
+### Lesson 76 (14.12.26)
 
 - Concepts:
   
@@ -1771,7 +1771,7 @@ Register accounts on Online Judges:
   | **Luogu**      | [Planting Trees](https://www.luogu.com.cn/problem/P1484)                     | _Greedy with Regret, Linked List_    |
   | **Luogu**      | [Planting Trees (Circular)](https://www.luogu.com.cn/problem/P1792)          | _Greedy with Regret, Linked List_    |
 
-### Lesson 77 (11.11.26)
+### Lesson 77 (16.12.26)
 
 - Concepts:
   
@@ -1796,7 +1796,7 @@ Register accounts on Online Judges:
   | **Luogu**   | [Evenly Divided Data](https://www.luogu.com.cn/problem/P2503)            | _Simulated Annealing_                |
   | **AtCoder** | [AtCoder Ad (AHC001)](https://atcoder.jp/contests/ahc001/tasks/ahc001_a) | _Heuristic, Simulated Annealing_     |
 
-### Lesson 78 (13.11.26)
+### Lesson 78 (18.12.26)
 
 - Concepts:
   
@@ -1825,7 +1825,7 @@ Register accounts on Online Judges:
   | **Codeforces** | [Remainders Game](https://codeforces.com/problemset/problem/687/B)                      | _CRT, Number Theory_                 |
   | **Codeforces** | [Two chandeliers](https://codeforces.com/problemset/problem/1500/B)                     | _CRT, Binary Search_                 |
 
-### Lesson 79 (16.11.26)
+### Lesson 79 (21.12.26)
 
 - Concepts:
   
@@ -1848,7 +1848,7 @@ Register accounts on Online Judges:
   | **Codeforces** | [(Zero XOR Subset)-less](https://codeforces.com/problemset/problem/1101/G)            | _XOR Basis, Bitwise_ |
   | **Codeforces** | [Shortest Path Problem?](https://codeforces.com/problemset/problem/845/G)             | _XOR Basis, Graphs_  |
 
-### Lesson 80 (18.11.26)
+### Lesson 80 (23.12.26)
 
 - Concepts:
   
