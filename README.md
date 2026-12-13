@@ -167,13 +167,13 @@ Register accounts on Online Judges:
 
 - Practice Problems:
   
-  | OJ        | Name                                                                                       | Categories      |
-  |:---------:|:------------------------------------------------------------------------------------------:|:---------------:|
-  | **Luogu** | [P3353 The Stars Shining Outside Your Window - 洛谷](https://www.luogu.com.cn/problem/P3353) | _Prefix Sum_    |
-  | **Luogu** | [P1115 Maximum Subarray Sum - 洛谷](https://www.luogu.com.cn/problem/P1115)                  | _Prefix Sum_    |
-  | **VNOJ**  | [nkseq](https://oj.vnoi.info/problem/nkseq)                                                | _Prefix Sum_    |
-  | **VNOJ**  | [vboard](https://oj.vnoi.info/problem/vboard)                                              | _Prefix Sum 2D_ |
-  | **VNOJ**  | [maxcub](https://oj.vnoi.info/problem/maxcub)                                              | _Prefix Sum 3D_ |
+  |     OJ    |                                         Name                                         |    Categories   |
+  |:---------:|:------------------------------------------------------------------------------------:|:---------------:|
+  | **Luogu** | [The Stars Shining Outside Your Window - 洛谷](https://www.luogu.com.cn/problem/P3353) | _Prefix Sum_    |
+  | **Luogu** | [Maximum Subarray Sum - 洛谷](https://www.luogu.com.cn/problem/P1115)                  | _Prefix Sum_    |
+  | **VNOJ**  | [nkseq](https://oj.vnoi.info/problem/nkseq)                                          | _Prefix Sum_    |
+  | **VNOJ**  | [vboard](https://oj.vnoi.info/problem/vboard)                                        | _Prefix Sum 2D_ |
+  | **VNOJ**  | [maxcub](https://oj.vnoi.info/problem/maxcub)                                        | _Prefix Sum 3D_ |
 
 ### Lesson 6 (03.12.22)
 
@@ -1560,7 +1560,7 @@ Register accounts on Online Judges:
   | **AtCoder**    | [People on a Line](https://atcoder.jp/contests/abc087/tasks/arc090_b)       | _Weighted DSU_    |
   | **Codeforces** | [Mahmoud and a Dictionary](https://codeforces.com/problemset/problem/766/D) | _DSU with Parity_ |
   | **Codeforces** | [The Number of Imposters](https://codeforces.com/problemset/problem/1594/D) | _DSU with Parity_ |
-  | **Luogu**      | [P2024 Food Chain](https://www.luogu.com.cn/problem/P2024)                  | _Weighted DSU_    |
+  | **Luogu**      | [Food Chain](https://www.luogu.com.cn/problem/P2024)                        | _Weighted DSU_    |
 
 ### Lesson 68 (19.10.26)
 
@@ -1698,7 +1698,7 @@ Register accounts on Online Judges:
   |:--------------:|:-----------------------------------------------------------------------------------:|:------------------------------:|
   | **Codeforces** | [Ciel and Gondolas](https://codeforces.com/problemset/problem/321/E)                | _DP, Divide and Conquer_       |
   | **Codeforces** | [Yet Another Minimization Problem](https://codeforces.com/problemset/problem/868/F) | _DP, Divide and Conquer_       |
-  | **Luogu**      | [P1880 Stone Merging](https://www.luogu.com.cn/problem/P1880)                       | _Range DP, Knuth Optimization_ |
+  | **Luogu**      | [Stone Merging](https://www.luogu.com.cn/problem/P1880)                             | _Range DP, Knuth Optimization_ |
 
 ### Lesson 74 (04.11.26)
 
@@ -1715,11 +1715,11 @@ Register accounts on Online Judges:
 
 - Practice Problems:
   
-  |       OJ       |                                       Name                                      |               Categories               |
-  |:--------------:|:-------------------------------------------------------------------------------:|:--------------------------------------:|
-  | **CSES**       | [Dynamic Connectivity](https://cses.fi/problemset/task/2133)                    | _DSU Rollback, Offline Processing_     |
-  | **Codeforces** | [Bipartite Checking](https://codeforces.com/problemset/problem/813/F)           | _DSU Rollback, Offline Processing_     |
-  | **Luogu**      | [P3810 Three-dimensional Partial Order](https://www.luogu.com.cn/problem/P3810) | _CDQ Divide and Conquer, Fenwick Tree_ |
+  |       OJ       |                                    Name                                   |               Categories               |
+  |:--------------:|:-------------------------------------------------------------------------:|:--------------------------------------:|
+  | **CSES**       | [Dynamic Connectivity](https://cses.fi/problemset/task/2133)              | _DSU Rollback, Offline Processing_     |
+  | **Codeforces** | [Bipartite Checking](https://codeforces.com/problemset/problem/813/F)     | _DSU Rollback, Offline Processing_     |
+  | **Luogu**      | [Three-dimensional Partial Order](https://www.luogu.com.cn/problem/P3810) | _CDQ Divide and Conquer, Fenwick Tree_ |
 
 ### Lesson 75 (06.11.26)
 
@@ -1737,15 +1737,15 @@ Register accounts on Online Judges:
 
 - Practice Problems:
   
-  |       OJ       |                                               Name                                              |               Categories               |
-  |:--------------:|:-----------------------------------------------------------------------------------------------:|:--------------------------------------:|
-  | **Codeforces** | [The Child and Sequence](https://codeforces.com/problemset/problem/438/D)                       | _Segment Tree Beats_                   |
-  | **Luogu**      | [P4145 Seven Minutes of Creation 2 (Range Square Root)](https://www.luogu.com.cn/problem/P4145) | _Segment Tree, Amortized Analysis_     |
-  | **Luogu**      | [P6242 Segment Tree 3 (Template)](https://www.luogu.com.cn/problem/P6242)                       | _Segment Tree Beats_                   |
-  | **Codeforces** | [Machine Learning](https://codeforces.com/problemset/problem/940/F)                             | _Mo's Algorithm with Updates_          |
-  | **Luogu**      | [P1903 Counting Colors](https://www.luogu.com.cn/problem/P1903)                                 | _Mo's Algorithm with Updates_          |
-  | **SPOJ**       | [COT2](https://www.spoj.com/problems/COT2/)                                                     | _Mo's Algorithm on Trees, LCA_         |
-  | **Luogu**      | [P4074 Candy Park](https://www.luogu.com.cn/problem/P4074)                                      | _Mo's Algorithm on Trees with Updates_ |
+  |       OJ       |                                            Name                                           |               Categories               |
+  |:--------------:|:-----------------------------------------------------------------------------------------:|:--------------------------------------:|
+  | **Codeforces** | [The Child and Sequence](https://codeforces.com/problemset/problem/438/D)                 | _Segment Tree Beats_                   |
+  | **Luogu**      | [Seven Minutes of Creation 2 (Range Square Root)](https://www.luogu.com.cn/problem/P4145) | _Segment Tree, Amortized Analysis_     |
+  | **Luogu**      | [Segment Tree 3 (Template)](https://www.luogu.com.cn/problem/P6242)                       | _Segment Tree Beats_                   |
+  | **Codeforces** | [Machine Learning](https://codeforces.com/problemset/problem/940/F)                       | _Mo's Algorithm with Updates_          |
+  | **Luogu**      | [Counting Colors](https://www.luogu.com.cn/problem/P1903)                                 | _Mo's Algorithm with Updates_          |
+  | **SPOJ**       | [COT2](https://www.spoj.com/problems/COT2/)                                               | _Mo's Algorithm on Trees, LCA_         |
+  | **Luogu**      | [Candy Park](https://www.luogu.com.cn/problem/P4074)                                      | _Mo's Algorithm on Trees with Updates_ |
 
 ### Lesson 76 (09.11.26)
 
@@ -1764,12 +1764,12 @@ Register accounts on Online Judges:
   
   |       OJ       |                                     Name                                     |              Categories              |
   |:--------------:|:----------------------------------------------------------------------------:|:------------------------------------:|
-  | **Luogu**      | [P2949 Work Scheduling](https://www.luogu.com.cn/problem/P2949)              | _Greedy with Regret, Priority Queue_ |
-  | **Luogu**      | [P4053 Building Repair](https://www.luogu.com.cn/problem/P4053)              | _Greedy with Regret, Priority Queue_ |
+  | **Luogu**      | [Work Scheduling](https://www.luogu.com.cn/problem/P2949)                    | _Greedy with Regret, Priority Queue_ |
+  | **Luogu**      | [Building Repair](https://www.luogu.com.cn/problem/P4053)                    | _Greedy with Regret, Priority Queue_ |
   | **Codeforces** | [Buy Low Sell High](https://codeforces.com/problemset/problem/865/D)         | _Greedy with Regret, Priority Queue_ |
   | **Codeforces** | [Least Cost Bracket Sequence](https://codeforces.com/problemset/problem/3/D) | _Greedy with Regret, Priority Queue_ |
-  | **Luogu**      | [P1484 Planting Trees](https://www.luogu.com.cn/problem/P1484)               | _Greedy with Regret, Linked List_    |
-  | **Luogu**      | [P1792 Planting Trees (Circular)](https://www.luogu.com.cn/problem/P1792)    | _Greedy with Regret, Linked List_    |
+  | **Luogu**      | [Planting Trees](https://www.luogu.com.cn/problem/P1484)                     | _Greedy with Regret, Linked List_    |
+  | **Luogu**      | [Planting Trees (Circular)](https://www.luogu.com.cn/problem/P1792)          | _Greedy with Regret, Linked List_    |
 
 ### Lesson 77 (11.11.26)
 
@@ -1788,13 +1788,13 @@ Register accounts on Online Judges:
 
 - Practice Problems:
   
-  |       OJ       |                                   Name                                   |              Categories              |
-  |:--------------:|:------------------------------------------------------------------------:|:------------------------------------:|
-  | **Luogu**      | [P1120 Small Sticks](https://www.luogu.com.cn/problem/P1120)             | _Backtracking, Pruning_              |
-  | **Luogu**      | [P1337 Balance Point](https://www.luogu.com.cn/problem/P1337)            | _Hill Climbing, Simulated Annealing_ |
-  | **Luogu**      | [P3878 Dividing Gold Coins](https://www.luogu.com.cn/problem/P3878)      | _Simulated Annealing_                |
-  | **Luogu**      | [P2503 Evenly Divided Data](https://www.luogu.com.cn/problem/P2503)      | _Simulated Annealing_                |
-  | **AtCoder**    | [AtCoder Ad (AHC001)](https://atcoder.jp/contests/ahc001/tasks/ahc001_a) | _Heuristic, Simulated Annealing_     |
+  |      OJ     |                                   Name                                   |              Categories              |
+  |:-----------:|:------------------------------------------------------------------------:|:------------------------------------:|
+  | **Luogu**   | [Small Sticks](https://www.luogu.com.cn/problem/P1120)                   | _Backtracking, Pruning_              |
+  | **Luogu**   | [Balance Point](https://www.luogu.com.cn/problem/P1337)                  | _Hill Climbing, Simulated Annealing_ |
+  | **Luogu**   | [Dividing Gold Coins](https://www.luogu.com.cn/problem/P3878)            | _Simulated Annealing_                |
+  | **Luogu**   | [Evenly Divided Data](https://www.luogu.com.cn/problem/P2503)            | _Simulated Annealing_                |
+  | **AtCoder** | [AtCoder Ad (AHC001)](https://atcoder.jp/contests/ahc001/tasks/ahc001_a) | _Heuristic, Simulated Annealing_     |
 
 ### Lesson 78 (13.11.26)
 
@@ -1816,14 +1816,14 @@ Register accounts on Online Judges:
 
 - Practice Problems:
   
-  |       OJ       |                                              Name                                             |              Categories              |
-  |:--------------:|:---------------------------------------------------------------------------------------------:|:------------------------------------:|
-  | **Luogu**      | [P1082 Congruence Equation](https://www.luogu.com.cn/problem/P1082)                           | _Extended Euclid, Modular Inverse_   |
-  | **AtCoder**    | [Throne](https://atcoder.jp/contests/abc186/tasks/abc186_e)                                   | _Extended Euclid, Linear Congruence_ |
-  | **Luogu**      | [P1495 Chinese Remainder Theorem (Template)](https://www.luogu.com.cn/problem/P1495)          | _CRT_                                |
-  | **Luogu**      | [P4777 Extended Chinese Remainder Theorem (Template)](https://www.luogu.com.cn/problem/P4777) | _Generalized CRT_                    |
-  | **Codeforces** | [Remainders Game](https://codeforces.com/problemset/problem/687/B)                            | _CRT, Number Theory_                 |
-  | **Codeforces** | [Two chandeliers](https://codeforces.com/problemset/problem/1500/B)                           | _CRT, Binary Search_                 |
+  |       OJ       |                                           Name                                          |              Categories              |
+  |:--------------:|:---------------------------------------------------------------------------------------:|:------------------------------------:|
+  | **Luogu**      | [Congruence Equation](https://www.luogu.com.cn/problem/P1082)                           | _Extended Euclid, Modular Inverse_   |
+  | **AtCoder**    | [Throne](https://atcoder.jp/contests/abc186/tasks/abc186_e)                             | _Extended Euclid, Linear Congruence_ |
+  | **Luogu**      | [Chinese Remainder Theorem (Template)](https://www.luogu.com.cn/problem/P1495)          | _CRT_                                |
+  | **Luogu**      | [Extended Chinese Remainder Theorem (Template)](https://www.luogu.com.cn/problem/P4777) | _Generalized CRT_                    |
+  | **Codeforces** | [Remainders Game](https://codeforces.com/problemset/problem/687/B)                      | _CRT, Number Theory_                 |
+  | **Codeforces** | [Two chandeliers](https://codeforces.com/problemset/problem/1500/B)                     | _CRT, Binary Search_                 |
 
 ### Lesson 79 (16.11.26)
 
@@ -1844,7 +1844,7 @@ Register accounts on Online Judges:
   | **Codeforces** | [Sequence](https://codeforces.com/problemset/problem/13/C)                            | _DP, Slope Trick_    |
   | **Codeforces** | [Sonya and Problem Wihtout a Legend](https://codeforces.com/problemset/problem/713/C) | _DP, Slope Trick_    |
   | **AtCoder**    | [Snuketoon](https://atcoder.jp/contests/abc217/tasks/abc217_h)                        | _DP, Slope Trick_    |
-  | **Luogu**      | [P3812 Linear Basis (Template)](https://www.luogu.com.cn/problem/P3812)               | _XOR Basis_          |
+  | **Luogu**      | [Linear Basis (Template)](https://www.luogu.com.cn/problem/P3812)                     | _XOR Basis_          |
   | **Codeforces** | [(Zero XOR Subset)-less](https://codeforces.com/problemset/problem/1101/G)            | _XOR Basis, Bitwise_ |
   | **Codeforces** | [Shortest Path Problem?](https://codeforces.com/problemset/problem/845/G)             | _XOR Basis, Graphs_  |
 
