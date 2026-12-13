@@ -1737,13 +1737,95 @@ Register accounts on Online Judges:
 
 - Practice Problems:
   
-  |       OJ       |                                    Name                                   |       Categories      |
-  |:--------------:|:-------------------------------------------------------------------------:|:---------------------:|
-  | **Codeforces** | [The Child and Sequence](https://codeforces.com/problemset/problem/438/D) | _Segment Tree Beats_  |
-  | **Codeforces** | [Machine Learning](https://codeforces.com/problemset/problem/940/F)       | _Mo's Algorithm_      |
-  | **SPOJ**       | [COT2](https://www.spoj.com/problems/COT2/)                               | _Mo's Algorithm, LCA_ |
+  |       OJ       |                                               Name                                              |               Categories               |
+  |:--------------:|:-----------------------------------------------------------------------------------------------:|:--------------------------------------:|
+  | **Codeforces** | [The Child and Sequence](https://codeforces.com/problemset/problem/438/D)                       | _Segment Tree Beats_                   |
+  | **Luogu**      | [P4145 Seven Minutes of Creation 2 (Range Square Root)](https://www.luogu.com.cn/problem/P4145) | _Segment Tree, Amortized Analysis_     |
+  | **Luogu**      | [P6242 Segment Tree 3 (Template)](https://www.luogu.com.cn/problem/P6242)                       | _Segment Tree Beats_                   |
+  | **Codeforces** | [Machine Learning](https://codeforces.com/problemset/problem/940/F)                             | _Mo's Algorithm with Updates_          |
+  | **Luogu**      | [P1903 Counting Colors](https://www.luogu.com.cn/problem/P1903)                                 | _Mo's Algorithm with Updates_          |
+  | **SPOJ**       | [COT2](https://www.spoj.com/problems/COT2/)                                                     | _Mo's Algorithm on Trees, LCA_         |
+  | **Luogu**      | [P4074 Candy Park](https://www.luogu.com.cn/problem/P4074)                                      | _Mo's Algorithm on Trees with Updates_ |
 
 ### Lesson 76 (09.11.26)
+
+- Concepts:
+  
+  - Exchange Arguments for Proving Greedy Strategies.
+  - Greedy with Regret (Retractable Greedy): Undoing Earlier Choices with a Priority Queue.
+  - Greedy with Regret on Linked Lists (Merging Neighbors).
+
+- Resources:
+  
+  - [Greedy: Regret Method - OI Wiki](https://oi-wiki.org/basic/greedy/)
+  - [Beginner's Guide to Greedy - Codeforces Blog](https://codeforces.com/blog/entry/150612)
+
+- Practice Problems:
+  
+  |       OJ       |                                     Name                                     |              Categories              |
+  |:--------------:|:----------------------------------------------------------------------------:|:------------------------------------:|
+  | **Luogu**      | [P2949 Work Scheduling](https://www.luogu.com.cn/problem/P2949)              | _Greedy with Regret, Priority Queue_ |
+  | **Luogu**      | [P4053 Building Repair](https://www.luogu.com.cn/problem/P4053)              | _Greedy with Regret, Priority Queue_ |
+  | **Codeforces** | [Buy Low Sell High](https://codeforces.com/problemset/problem/865/D)         | _Greedy with Regret, Priority Queue_ |
+  | **Codeforces** | [Least Cost Bracket Sequence](https://codeforces.com/problemset/problem/3/D) | _Greedy with Regret, Priority Queue_ |
+  | **Luogu**      | [P1484 Planting Trees](https://www.luogu.com.cn/problem/P1484)               | _Greedy with Regret, Linked List_    |
+  | **Luogu**      | [P1792 Planting Trees (Circular)](https://www.luogu.com.cn/problem/P1792)    | _Greedy with Regret, Linked List_    |
+
+### Lesson 77 (11.11.26)
+
+- Concepts:
+  
+  - Search Pruning and Branch and Bound.
+  - Local Search: Hill Climbing and Simulated Annealing.
+  - Heuristics for Partial Scores: Randomization and Time-limited Search.
+
+- Resources:
+  
+  - [Search Optimization (Pruning) - OI Wiki](https://oi-wiki.org/search/opt/)
+  - [Hill Climbing - OI Wiki](https://oi-wiki.org/misc/hill-climbing/)
+  - [Simulated Annealing - OI Wiki](https://oi-wiki.org/misc/simulated-annealing/)
+  - [[Tutorial] Simulated Annealing in Competitive Programming - Codeforces Blog](https://codeforces.com/blog/entry/94437)
+
+- Practice Problems:
+  
+  |       OJ       |                                   Name                                   |              Categories              |
+  |:--------------:|:------------------------------------------------------------------------:|:------------------------------------:|
+  | **Luogu**      | [P1120 Small Sticks](https://www.luogu.com.cn/problem/P1120)             | _Backtracking, Pruning_              |
+  | **Luogu**      | [P1337 Balance Point](https://www.luogu.com.cn/problem/P1337)            | _Hill Climbing, Simulated Annealing_ |
+  | **Luogu**      | [P3878 Dividing Gold Coins](https://www.luogu.com.cn/problem/P3878)      | _Simulated Annealing_                |
+  | **Luogu**      | [P2503 Evenly Divided Data](https://www.luogu.com.cn/problem/P2503)      | _Simulated Annealing_                |
+  | **AtCoder**    | [AtCoder Ad (AHC001)](https://atcoder.jp/contests/ahc001/tasks/ahc001_a) | _Heuristic, Simulated Annealing_     |
+
+### Lesson 78 (13.11.26)
+
+- Concepts:
+  
+  - Extended Euclidean Algorithm and Bézout's Identity.
+  - Linear Diophantine Equations and Linear Congruence Equations.
+  - Chinese Remainder Theorem (CRT).
+  - Generalized CRT (Non-coprime Moduli).
+
+- Resources:
+  
+  - [Extended Euclidean Algorithm - CP-Algorithms](https://cp-algorithms.com/algebra/extended-euclid-algorithm.html)
+  - [Linear Diophantine Equations - CP-Algorithms](https://cp-algorithms.com/algebra/linear-diophantine-equation.html)
+  - [Linear Congruence Equation - CP-Algorithms](https://cp-algorithms.com/algebra/linear_congruence_equation.html)
+  - [Chinese Remainder Theorem - CP-Algorithms](https://cp-algorithms.com/algebra/chinese-remainder-theorem.html)
+  - [Chinese Remainder Theorem - VNOI Wiki](https://wiki.vnoi.info/algo/math/crt)
+  - [Chinese Remainder Theorem - OI Wiki](https://oi-wiki.org/math/number-theory/crt/)
+
+- Practice Problems:
+  
+  |       OJ       |                                              Name                                             |              Categories              |
+  |:--------------:|:---------------------------------------------------------------------------------------------:|:------------------------------------:|
+  | **Luogu**      | [P1082 Congruence Equation](https://www.luogu.com.cn/problem/P1082)                           | _Extended Euclid, Modular Inverse_   |
+  | **AtCoder**    | [Throne](https://atcoder.jp/contests/abc186/tasks/abc186_e)                                   | _Extended Euclid, Linear Congruence_ |
+  | **Luogu**      | [P1495 Chinese Remainder Theorem (Template)](https://www.luogu.com.cn/problem/P1495)          | _CRT_                                |
+  | **Luogu**      | [P4777 Extended Chinese Remainder Theorem (Template)](https://www.luogu.com.cn/problem/P4777) | _Generalized CRT_                    |
+  | **Codeforces** | [Remainders Game](https://codeforces.com/problemset/problem/687/B)                            | _CRT, Number Theory_                 |
+  | **Codeforces** | [Two chandeliers](https://codeforces.com/problemset/problem/1500/B)                           | _CRT, Binary Search_                 |
+
+### Lesson 79 (16.11.26)
 
 - Concepts:
   
@@ -1759,10 +1841,14 @@ Register accounts on Online Judges:
   
   |       OJ       |                                          Name                                         |      Categories      |
   |:--------------:|:-------------------------------------------------------------------------------------:|:--------------------:|
+  | **Codeforces** | [Sequence](https://codeforces.com/problemset/problem/13/C)                            | _DP, Slope Trick_    |
   | **Codeforces** | [Sonya and Problem Wihtout a Legend](https://codeforces.com/problemset/problem/713/C) | _DP, Slope Trick_    |
+  | **AtCoder**    | [Snuketoon](https://atcoder.jp/contests/abc217/tasks/abc217_h)                        | _DP, Slope Trick_    |
+  | **Luogu**      | [P3812 Linear Basis (Template)](https://www.luogu.com.cn/problem/P3812)               | _XOR Basis_          |
   | **Codeforces** | [(Zero XOR Subset)-less](https://codeforces.com/problemset/problem/1101/G)            | _XOR Basis, Bitwise_ |
+  | **Codeforces** | [Shortest Path Problem?](https://codeforces.com/problemset/problem/845/G)             | _XOR Basis, Graphs_  |
 
-### Lesson 77 (11.11.26)
+### Lesson 80 (18.11.26)
 
 - Concepts:
   
