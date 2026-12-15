@@ -1800,6 +1800,31 @@ Register accounts on Online Judges:
 
 - Concepts:
   
+  - Local Search (continued): Neighborhood Design (Swap, Move, Segment Reversal / 2-opt).
+  - Incremental (Delta) Evaluation.
+  - Escaping Local Optima: Random Restarts and Temperature Tuning.
+
+- Resources:
+  
+  - [Introduction to Heuristics Contest Editorial (Japanese) - AtCoder](https://img.atcoder.jp/intro-heuristics/editorial.pdf)
+  - [Randomization Techniques - OI Wiki](https://oi-wiki.org/misc/rand-technique/)
+  - [2-opt - Wikipedia](https://en.wikipedia.org/wiki/2-opt)
+
+- Practice Problems:
+  
+  |      OJ     |                                                 Name                                                |                   Categories                  |
+  |:-----------:|:---------------------------------------------------------------------------------------------------:|:---------------------------------------------:|
+  | **AtCoder** | [AtCoder Contest Scheduling](https://atcoder.jp/contests/intro-heuristics/tasks/intro_heuristics_a) | _Local Search, Heuristic_                     |
+  | **AtCoder** | [Incremental Scoring](https://atcoder.jp/contests/intro-heuristics/tasks/intro_heuristics_c)        | _Incremental Evaluation_                      |
+  | **Luogu**   | [Haywire](https://www.luogu.com.cn/problem/P2210)                                                   | _Local Search, Random Restarts_               |
+  | **Luogu**   | [Coloring](https://www.luogu.com.cn/problem/P3936)                                                  | _Simulated Annealing, Incremental Evaluation_ |
+  | **Kattis**  | [Travelling Salesperson 2D](https://open.kattis.com/problems/tsp)                                   | _Local Search, 2-opt_                         |
+  | **AtCoder** | [Walking on Tiles (AHC002)](https://atcoder.jp/contests/ahc002/tasks/ahc002_a)                      | _Heuristic, Local Search_                     |
+
+### Lesson 79 (21.12.26)
+
+- Concepts:
+  
   - Extended Euclidean Algorithm and Bézout's Identity.
   - Linear Diophantine Equations and Linear Congruence Equations.
   - Chinese Remainder Theorem (CRT).
@@ -1825,7 +1850,7 @@ Register accounts on Online Judges:
   | **Codeforces** | [Remainders Game](https://codeforces.com/problemset/problem/687/B)                      | _CRT, Number Theory_                 |
   | **Codeforces** | [Two chandeliers](https://codeforces.com/problemset/problem/1500/B)                     | _CRT, Binary Search_                 |
 
-### Lesson 79 (21.12.26)
+### Lesson 80 (23.12.26)
 
 - Concepts:
   
@@ -1848,7 +1873,7 @@ Register accounts on Online Judges:
   | **Codeforces** | [(Zero XOR Subset)-less](https://codeforces.com/problemset/problem/1101/G)            | _XOR Basis, Bitwise_ |
   | **Codeforces** | [Shortest Path Problem?](https://codeforces.com/problemset/problem/845/G)             | _XOR Basis, Graphs_  |
 
-### Lesson 80 (23.12.26)
+### Lesson 81 (25.12.26)
 
 - Concepts:
   
